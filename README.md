@@ -31,6 +31,7 @@ My goal is to understand how intelligent algorithms can be integrated into robot
 
 ## Progress
 
-Currently working on Python fundamentals and Machine Learning foundations.
+- **Month 1 — Day 01:** Completed Python basics notes, ML foundations notes (AI vs ML vs DL, ML types), and 8 starter robotics/ML assignments.
+- **Month 1 — Day 02:** Added notes on Batch vs Online Learning and Instance-Based vs Model-Based Learning, plus Python typecasting and string-parsing practice.
 
 More projects and experiments will be added as I progress.
