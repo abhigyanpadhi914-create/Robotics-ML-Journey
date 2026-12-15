@@ -497,11 +497,10 @@ The type of ML depends mainly on the information available during learning:
 
 # What to learn next
 
-The next CampusX lectures move into additional learning approaches, including:
+The next CampusX lectures (**Lectures 4–6**) move into additional learning approaches, covered in [Day 02 ML Notes](../Day-02/ml-notes.md):
 
-- Batch (offline) learning.
-- Online learning.
-- Instance-based learning.
-- Model-based learning.
+- Batch (offline) learning (Lecture 4).
+- Online learning (Lecture 5).
+- Instance-based vs model-based learning (Lecture 6).
 
 For the robotics ML roadmap, understand the concepts first. You do not need to memorise every algorithm at this stage. Be able to identify the learning type from a real problem and explain why it fits.
