@@ -497,7 +497,7 @@ The type of ML depends mainly on the information available during learning:
 
 # What to learn next
 
-The next CampusX lectures (**Lectures 4–6**) move into additional learning approaches, covered in [Day 02 ML Notes](../Day-02/ml-notes.md):
+The next CampusX lectures (**Lectures 4–6**) move into additional learning approaches, covered in [Day 03 ML Notes](../Day-03/ml-notes.md) (building on the [Day 02 overview](../Day-02/ml-notes.md)):
 
 - Batch (offline) learning (Lecture 4).
 - Online learning (Lecture 5).

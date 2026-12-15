@@ -32,6 +32,7 @@ My goal is to understand how intelligent algorithms can be integrated into robot
 ## Progress
 
 - **Month 1 — Day 01:** Completed Python basics notes, ML foundations notes (AI vs ML vs DL, ML types), and 8 starter robotics/ML assignments.
-- **Month 1 — Day 02:** Expanded ML notes for CampusX Lectures 4–6 (Batch vs Online Learning, Instance-Based vs Model-Based Learning), plus Python typecasting and string-parsing practice.
+- **Month 1 — Day 02:** Added notes on Batch vs Online Learning and Instance-Based vs Model-Based Learning, plus Python typecasting and string-parsing practice.
+- **Month 1 — Day 03:** Added comprehensive ML notes for CampusX Lectures 4–6 (Batch Learning, Online Learning, and Instance-Based vs Model-Based Learning).
 
 More projects and experiments will be added as I progress.
